@@ -1,0 +1,65 @@
+
+
+
+Question 1: What is react?
+Answer : React is a JavaScript library used to build user interfaces.
+It lets us break the UI into small reusable pieces called components and makes updating the screen fast and efficient.
+
+Question 2: Who made React?
+Answwer: React was made by Jordan Walke, a software engineer at **Facebook**.
+He created it while working at Facebook to make building user interfaces easier and faster.
+
+Question 3: What is Babel?
+Answer : it acts like a translator.
+We write code in a newer or easier format (like JSX in React), and Babel changes it into normal JavaScript that works in the browser.
+So basically, Babel helps our code run properly even if the browser doesn’t support the latest features.
+
+Question 4: How does Babel convert HTML code in React into valid code?
+Answer : Babel converts the HTML-like code (JSX) in React into normal JavaScript that the browser can understand.
+In simple terms, when we write something like:
+```jsx
+<h1>Hello</h1>
+```
+Babel changes it into:
+```javascript
+React.createElement('h1', null, 'Hello');
+```
+So basically, Babel is just translating the easy-to-write JSX into actual JavaScript code that React can run in the browser.
+
+Question 5: What is ReactDOM used for? Write an example.
+Answer : ReactDOM is used to show React content on the web page.
+It takes what we create in React and puts it into the browser so we can see it.
+ Example:
+javascript
+const element = <h1>Hello World</h1>;
+ReactDOM.render(element, document.getElementById('root'));
+In this example, ReactDOM is taking the element and displaying it inside the root div on the page.
+
+Question 6: What packages do you need to import to work with React?
+Answer : We need to import two main packages to work with React.
+First is React, which is used to create elements and components.
+Second is ReactDOM, which is used to display those elements in the browser.
+So basically, React handles what we want to create, and ReactDOM handles showing it on the screen.
+
+Question 7: How do you add React to a web application?
+Answer : We add React to a web application by including its library and connecting it to our HTML.
+First, we create a simple HTML file with a div (usually called root).
+Then, we add React and ReactDOM using script tags or install them using tools like npm.
+After that, we write our React code and use ReactDOM to render it inside that root div.
+
+Question 8: What is React.createElement?
+Answer : React.createElement is just a function that React uses to create elements.
+In simple terms, it’s how we tell React what we want on the screen. we give it the type of element, its properties, and what goes inside it.
+When we write JSX, we usually don’t see it, but React automatically converts our code into React.createElement behind the scenes.
+
+Question 9:What are the three properties that createElement accepts?
+Answer: First is the type, which means what you want to create like a div or h1.
+Second is props, which are just the attributes like class, id, etc.
+Third is children, which is whatever you want to put inside the element, like text or other elements.
+
+Question 10: What is the meaning of Render and Root?
+Answer : Render means to display something on the screen. In React, it means showing elements in the browser.
+Root means the main HTML container where the React app is placed. It is the div where all React content appears.
+
+ 
+
